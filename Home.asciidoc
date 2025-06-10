@@ -1,0 +1,17 @@
+Machine Learning Bootcamp 
+Atividade 1 
+
+1. Explique, com suas palavras, o que é Machine Learning?
+Machine Learning é uma área da IA que aprendam e melhorem de forma autônoma, a partir de dados e padrões. 
+
+2. Explique o conceito de conjunto de treinamento, conjunto de validação e conjunto de teste em machine learning
+Conjunto de treinamento é um subconjunto de dados usado para treinar um sistema de machine learning; Conjunto de validação é um subconjunto de dados, assim como o conjunto de treinamento, mas diferente desse, é usado para avaliar o desempenho do modelo durante o treinamento; Conjunto de teste é um subconjunto de dados que o modelo não viu durante o treinamento e que é usado para avaliar a capacidade do modelo de generalizar.
+
+3. Explique como você lidaria com dados ausentes em um conjunto de dados de treinamento.
+Iria usar modelos ou algoritmos que estimassem com base nos dados disponíveis os valores ausentes. 
+
+4. O que é uma matriz de confusão e como ela é usada para avaliar o desempenho de um modelo preditivo?
+É uma tabela que compara os resultados previstos por um modelo com os resultados reais, mostrando o número de acertos e erros para cada classe.
+
+5. Em quais áreas (tais como construção civil, agricultura, saúde, manufatura, entre outras) você acha mais interessante aplicar algoritmos de machine learning?
+Em áreas relacionadas à agricultura, usando para para previsões climáticas concisas e melhoramento de colheitas. 
